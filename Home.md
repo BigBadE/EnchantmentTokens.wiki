@@ -1,6 +1,9 @@
 Welcome to the EnchantmentTokens wiki!
 
-This wiki will be a simple guide to creating a custom enchantment using the EnchantmentTokens API.
+This Wiki will be a guide for not only developers, but server owners too.
 
-First step is installing EnchantmentTokens, take the latest release from releases for the dependency.
+---
 
+[Click here for the guide for developers](Developing.md)
+
+The rest of this guide is for server owners.
