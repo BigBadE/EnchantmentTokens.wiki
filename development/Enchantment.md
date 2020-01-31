@@ -9,7 +9,7 @@ Name is shown in the item lore, enchantment menu, and signs.
 
 The Icon is used for the CustomEnchant command.
 
-The namespace is optional and won't really effect much other than putting a name on the registered enchantment key.
+The Namespace should be set to the name of the addon.
 
 You then have to set the item target. You have two options:
 EnchantmentBase#addTargets()
