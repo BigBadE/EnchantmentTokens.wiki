@@ -6,15 +6,21 @@ Name (ListenerType, Event)
 The event can get put in place of Event in EnchantmentEvent
 
 - All:
-    - Equip (HELD)
-    - Unequip (SWAPPED)
-    - Enchanted (ENCHANT, EnchantmentApplyEvent)
+    - Help (HELD)
+    - Swapped (SWAPPED)
+    - Enchanted (ENCHANT)
+    - Death (DEATH)
+    - Potion Apply (POTION_APPLY)
+    - Potion Removed (POTION_REMOVE)
+    
 - Pickaxe:
-    - Block break (BLOCKBREAK, BlockBreakEvent)
-    - Block damage (BLOCKDAMAGE, BlockDamageEvent)
+    - Block Break (BLOCKBREAK)
+    - Block Damage (BLOCKDAMAGE)
+    
 - Armor:
-    - Armor Equip (EQUIP, ArmorEquipEvent)
-    - Armor Unequip (UNEQUIP, ArmorEquipEvent)
+    - Equip (EQUIP)
+    - Unequip (UNEQUIP)
+    
 - Sword:
         
 - Shield:

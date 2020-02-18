@@ -12,7 +12,7 @@ Luckily, EnchantmentListener is a FunctionalInterface, so you can use something 
 
 ```
 @EnchantmentListener(type = ListenerType.BLOCKBREAK)
-public EnchantmentListener<EnchantmentEvent<BlockBreakEvent>> onBlockBreak() {
+public EnchantmentListener<EnchantmentEvent> onBlockBreak() {
     return (event) -> {
         event.getUser().sendMessage("Block break!");
     };
