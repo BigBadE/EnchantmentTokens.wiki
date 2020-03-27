@@ -19,4 +19,5 @@ public EnchantmentListener<EnchantmentEvent> onBlockBreak() {
 }
 ```
 
-See [Events.md](development/Events.md) for a list of events.
+See [Events.md](Events.md) for a list of events.
+If an event is not compatible with the latest version, it will not be called (for instance ListenerType.RIPTIDE).

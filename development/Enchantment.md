@@ -1,9 +1,9 @@
 Making an enchantment is a pretty simple, yet flexible process.
-Your enchantment class must extend EnchantmentBase. 
+Your enchantment class must extend CustomEnchantment, but may directly extend BaseEnchantment.
 
-The EnchantmentBase constructor is like this:
+The CustomEnchantment constructor is like this:
 
-Name, Icon, Namespace (Optional)
+Key, Name, Icon
 
 Name is shown in the item lore, enchantment menu, and signs.
 
@@ -15,10 +15,14 @@ You then have to set the item target. You have two options:
 EnchantmentBase#addTargets()
 EnchantmentBase#setTarget()
 
-addTargets is used for materials. The MaterialGroupUtils class has an array of each item type. You can add individual materials too.
+setTarget allows you to set what your enchantment can target. You can either implement ITargetWrapper,
+or make a new EnchantmentTargetWrapper or MaterialTargetWrapper.
 
-setTarget sets a singular enchantment target. This is useful for things like pickaxes, but doesn't have an option for non-vanilla enchantable items like shields.
+EnchantmentTargetWrapper is used for EnchantmentTypes. Directly set the type for old item types (TOOL, ALL, etc...)
+Use a string name for new types ("crossbow", "trident")
+
+MaterialTargetWrapper is for materials, mostly used for shields. Any items added after 1.8 should have string names, and not materials.
 
 The next step is setting up event listeners and configuration values.
 
-See [Enchantment Listeners](development/EnchantmentListener.md) and [Configuration](development/Configuration.md)
+See [Enchantment Listeners](EnchantmentListener.md) and [Configuration](Configuration.md)

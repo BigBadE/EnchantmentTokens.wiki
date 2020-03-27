@@ -1,7 +1,7 @@
 Events:
 
 Each event is in this format:
-Name (ListenerType, Event)
+Name (ListenerType)
 
 The event can get put in place of Event in EnchantmentEvent
 
@@ -9,24 +9,26 @@ The event can get put in place of Event in EnchantmentEvent
     - Help (HELD)
     - Swapped (SWAPPED)
     - Enchanted (ENCHANT)
+    - Damaged (DAMAGE)
     - Death (DEATH)
     - Potion Apply (POTION_APPLY)
     - Potion Removed (POTION_REMOVE)
-    
 - Pickaxe:
-    - Block Break (BLOCKBREAK)
-    - Block Damage (BLOCKDAMAGE)
-    
+    - Block Break (BLOCK_BREAK)
+    - Block Damage (BLOCK_DAMAGE)
 - Armor:
     - Equip (EQUIP)
     - Unequip (UNEQUIP)
-    
 - Sword:
-        
+
 - Shield:
-    
+    - Block
 - Fishing Rod:
     
 - Trident:
-    
-- Bow/Crossbow:
+    - Riptide
+    - Throw
+- Bow:
+    - Shoot
+- Crossbow:
+    - Shoot
