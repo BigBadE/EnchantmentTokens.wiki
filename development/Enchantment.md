@@ -3,20 +3,18 @@ Your enchantment class must extend CustomEnchantment, but may directly extend Ba
 
 The CustomEnchantment constructor is like this:
 
-Key, Name, Icon
+Key, Icon, Name
 
 Name is shown in the item lore, enchantment menu, and signs.
 
 The Icon is used for the CustomEnchant command.
 
-The Namespace should be set to the name of the addon.
+The Namespace should be in the constructor for your enchantment.
 
-You then have to set the item target. You have two options:
-EnchantmentBase#addTargets()
+You then have to set the item target. You should call
 EnchantmentBase#setTarget()
 
-setTarget allows you to set what your enchantment can target. You can either implement ITargetWrapper,
-or make a new EnchantmentTargetWrapper or MaterialTargetWrapper.
+You can either implement ITargetWrapper, or make a new EnchantmentTargetWrapper or MaterialTargetWrapper.
 
 EnchantmentTargetWrapper is used for EnchantmentTypes. Directly set the type for old item types (TOOL, ALL, etc...)
 Use a string name for new types ("crossbow", "trident")

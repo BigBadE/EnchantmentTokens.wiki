@@ -8,14 +8,16 @@ the value of the field is the default value.
 
 The annotation has a "location" value. This can be used for subsections. For example:
 
-@ConfigurationField("test")
-String value = "testing"
+@ConfigurationField(location = "test", name = "value")
+String testValue = "testing"
 
-Will check (name).test for the value "value", if it is not there it will set it to "testing".
+Will check (name).test for the key "value", if it is not there it will set it to "testing".
 
 NOTE: This will NOT be saved on server stopping. 
-If you would like to have more control setting/parse values, set them in EnchantmentBase#loadConfig().
-You have to get the section, use a ConfigurationField with a type of ConfigurationSection and set it that way.
+If you would like to have more control setting/parse values, such as parsing a string into a material, 
+use EnchantmentBase#loadConfig().
+
+If you have to get the section, use a ConfigurationField with a type of ConfigurationSection and set it that way.
 Ex:
 @ConfigurationField
 ConfigurationSection section;

@@ -6,18 +6,16 @@ EnchantmentListeners are easy to make, just create a new method, and annotate it
 
 With TYPE as the listener type you are listening for.
 
-The method has to return a EnchantmentListener<EnchantmentEvent<Event>>.
-
-Luckily, EnchantmentListener is a FunctionalInterface, so you can use something like the following method:
+The method has to take an EnchantmentEvent as the argument, you can specify the type of event or not.
 
 ```
 @EnchantmentListener(type = ListenerType.BLOCKBREAK)
-public EnchantmentListener<EnchantmentEvent> onBlockBreak() {
-    return (event) -> {
-        event.getUser().sendMessage("Block break!");
-    };
+public void onBlockBreak(EnchantmentEvent<BlockBreakEvent>) {
+    event.getUser().sendMessage("Block break!");
 }
 ```
+
+You can replace BlockBreakEvent with ? if you don't need it.
 
 See [Events.md](Events.md) for a list of events.
 If an event is not compatible with the latest version, it will not be called (for instance ListenerType.RIPTIDE).
