@@ -13,7 +13,8 @@ Events:
     - Swapped (SWAPPED, InventoryClickEvent/PlayerDropItemEvent)
     - Enchanted (ENCHANT, EnchantmentApplyEvent)
     - Damaged (DAMAGE, EntityDamagedByEntityEvent)
-    - Death (DEATH, PlayerDeathEvent)
+    - Pre-Death (DEATH_BEFORE, EntityDamageByEntityEvent)
+    - Post-Death (DEATH_AFTER, PlayerDeathEvent)
     - Potion Apply (POTION_APPLY, EntityPotionEffectEvent)
     - Potion Removed (POTION_REMOVE, EntityPotionEffectEvent)
 - Pickaxe:
