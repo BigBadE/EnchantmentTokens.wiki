@@ -15,7 +15,7 @@ public void onBlockBreak(EnchantmentEvent<BlockBreakEvent>) {
 }
 ```
 
-You can replace BlockBreakEvent with ? if you don't need it.
+You can replace BlockBreakEvent with ? if you don't need direct access to the event.
 
-See [Events.md](Events.md) for a list of events.
+See [[Events.md|Events.md]] for a list of events.
 If an event is not compatible with the latest version, it will not be called (for instance ListenerType.RIPTIDE).

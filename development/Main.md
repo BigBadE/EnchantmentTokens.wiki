@@ -11,4 +11,4 @@ Each EnchantmentAddon requires an addon.yml file. It will be treated like a plug
 - Author
 - Version
 
-Fields can be annotated with [ConfigurationField](Configuration.md) and [EnchantmentListener](EnchantmentListener.md).
+Fields can be annotated with [[ConfigurationField|Configuration.md]] and [[EnchantmentListener|EnchantmentListener.md]].

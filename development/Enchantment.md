@@ -23,4 +23,4 @@ MaterialTargetWrapper is for materials, mostly used for shields. Any items added
 
 The next step is setting up event listeners and configuration values.
 
-See [Enchantment Listeners](EnchantmentListener.md) and [Configuration](Configuration.md)
+See [[Enchantment Listeners|EnchantmentListener.md]] and [Configuration](Configuration.md)

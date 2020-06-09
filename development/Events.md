@@ -1,4 +1,4 @@
-If you don't need access to the Bukkit event (ex. setting the xp in the fish event) just make it a wildcard
+If you don't need to access the Bukkit event (ex. setting the xp in the fish event) just make it a wildcard
 ex
 public void myEventListener(EnchantmentEvent<?> event) { }
 
